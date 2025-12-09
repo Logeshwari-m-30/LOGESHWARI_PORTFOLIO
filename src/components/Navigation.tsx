@@ -13,8 +13,6 @@ const Navigation = () => {
     { name: "About", path: "/about", icon: User },
     { name: "Skills", path: "/skills", icon: Code },
     { name: "Projects", path: "/projects", icon: Briefcase },
-    { name: "Coding", path: "/coding", icon: FileText },
-    { name: "Articles", path: "/articles", icon: BookOpen },
     { name: "Contact", path: "/contact", icon: Mail },
   ];
 

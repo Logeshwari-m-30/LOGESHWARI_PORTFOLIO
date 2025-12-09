@@ -7,7 +7,7 @@ const Projects = () => {
   const projects = [
     {
       title: "Inventory Management System",
-      role: "Full Stack Developer",
+      role: "Frontend Developer",
       duration: "Sep 2024 - Dec 2024",
       teamSize: 3,
       technologies: ["HTML", "MySQL"],
@@ -24,7 +24,7 @@ const Projects = () => {
     },
     {
       title: "Fake News Detection System",
-      role: "Full Stack Developer",
+      role: "Frontend Developer",
       duration: "Sep 2025 - Nov 2025",
       teamSize: 1,
       technologies: ["Python", "Flask", "HTML", "MySQL", "Machine Learning"],

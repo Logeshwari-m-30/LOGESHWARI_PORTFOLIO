@@ -144,7 +144,7 @@ const Articles = () => {
               {[
                 "React Best Practices",
                 "UI/UX Design Principles",
-                "Full Stack Development Tips",
+                "Frontend Development Tips",
                 "Database Optimization",
                 "Project Case Studies",
                 "Learning Resources",

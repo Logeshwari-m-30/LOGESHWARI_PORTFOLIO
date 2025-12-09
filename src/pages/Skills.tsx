@@ -51,7 +51,7 @@ const Skills = () => {
 
   const areasOfInterest = [
     { name: "UI/UX Design", icon: "🎨" },
-    { name: "Full Stack Development", icon: "💻" },
+    { name: "Frontend Development", icon: "💻" },
     { name: "Database Management", icon: "🗄️" },
     { name: "Graphic Design", icon: "✨" },
   ];

@@ -7,7 +7,7 @@ import { Link } from "react-router-dom";
 const Home = () => {
   const roles = [
     "ECE Student",
-    "Aspiring Full Stack Developer",
+    "Aspiring Frontend Developer",
     "UI/UX Enthusiast",
   ];
 

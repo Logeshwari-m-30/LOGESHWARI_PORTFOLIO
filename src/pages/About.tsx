@@ -24,7 +24,7 @@ const About = () => {
 
   const interests = [
     "UI/UX Design",
-    "Full Stack Development",
+    "Frontend Development",
     "Database Management",
     "Graphic Design",
   ];
